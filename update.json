@@ -1,13 +1,15 @@
 {
-  "versionCode": 140,
-  "versionName": "0.4.0",
-  "apkParts": [
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part1",
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part2",
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part3",
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part4"
-  ],
-  "sha256": "30137936e78296ed41185528a20693992ea17e9fb250da3b918c39773bf79cb1",
+  "versionCode": 205,
+  "versionName": "1.0.5",
+  "changelog": "إصلاح عيوب راوي 1.0.4: مرفقات أثناء التشغيل لا تضيع بصمت، نتائج إنهاء وتحرير وتسجيل فشل الطابور لا تُتجاهل فلا تكرار ولا حلقة سامة وإنهاء قبل توجيه لا يضيع التوجيه، توقيت استرداد مدّعى بمؤقّت لا يعلّق وخطأ آمن، اختبارات تكامل.",
+  "sha256": "de9d3936e54d67aa4c4b3bce633c2e8f814b0490c37df24d79b6c20b7e5cb591",
   "certSha256": "d14edcb611f4de4ff4b2f566f008e54f61d4d63b77e3bda4775dec26580dadaf",
-  "changelog": "Stage 2 files/editor/checkpoints"
+  "sizeBytes": 43622329,
+  "apkUrl": "",
+  "apkParts": [
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.5-arm64.apk.part0",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.5-arm64.apk.part1",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.5-arm64.apk.part2"
+  ],
+  "signature": "eXuOIbPM2Km1rDdbrDV07thaHjQGqu/tMl3j8beD+soviMfkodD/noE0KQXvCJE7ui+RuH6VrRoOjQxzMCv5QKhpqjxZidlJKK30gNJW6w7him1HQ0Hq5MkAZ2Oc9w6ITB2YunBTByDltOue5TZH+Z5FQ44Bszd/2TUaAI0mkRBq2bTBR/vMQ0DKzlck6bv+7bfs4CjN+9UE3ukCFSfU8DgePJxcixjSBREubPn27F/wl/Vun1mgu1kRVfgKifgbXrajbTIzXAFxs/ByxGiftJ0aTpHQwm8t37TjEcbb60SizmFBFCOKSCzA5YR8KVSTC9h4x6/awg7vOp/Hk0UjEPQUbfFFjQOeP2HcVpOQAAGBDmhtLRS6w0C6CH3i7QkiuwQPwsrwrtHQe2qXZp5aTzIofsVPJ0Dp2QXmvJXj1ty/3UUTj6ntyrmtpaT+r2xSY7n4MX5RtGo4f/i7PCiEf/1Ott/jVxFE27Qr/YBehSSuKOoFN3zn4TkgEpBOT+qu2ERspmTqSLUJjoXbBFaeZUAcsXzMO7PAZQ2ctnTukGbIGgZSOiVo3K4y3YSewm6pLrKc/dJpv2+9tdX31gPNnbYpGm0zB1EH6xyhrLC6s0r1anJ7LbrgTYUKSHMJsOqr6afjUfDiSxfzONWjZ0udO4desb43IMMKUuxexd+rsI4="
 }
