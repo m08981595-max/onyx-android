@@ -1,0 +1,13 @@
+{
+  "versionCode": 140,
+  "versionName": "0.4.0",
+  "apkParts": [
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part1",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part2",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part3",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/ONYX-Android-0.4.0-arm64.apk.part4"
+  ],
+  "sha256": "30137936e78296ed41185528a20693992ea17e9fb250da3b918c39773bf79cb1",
+  "certSha256": "d14edcb611f4de4ff4b2f566f008e54f61d4d63b77e3bda4775dec26580dadaf",
+  "changelog": "Stage 2 files/editor/checkpoints"
+}
