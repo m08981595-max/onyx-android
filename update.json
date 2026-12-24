@@ -1,15 +1,15 @@
 {
-  "versionCode": 214,
-  "versionName": "1.0.14",
-  "changelog": "إصلاح زحمة التليفون وفقاعة الرد، حزم git وpython تتصلح وتتحقق بالإصدار، اختيار مشروع من مدير الملفات، اقتران ADB بالكود بس، تحديثات تلقائية من GitHub، حالة MCP والوكلاء المتخصصين ظاهرة.",
-  "sha256": "ff2ad3ccf60c47b5c6bc8d39da17e8d4ba94fc74a014dadc0b1415ad8717e650",
+  "versionCode": 215,
+  "versionName": "1.0.15",
+  "changelog": "حزمة مستقلة جديدة com.onyxai تنزل جنب Termux الرسمي والنسخة القديمة، والتحديث التلقائي من com.termux القديمة لن يثبت فوقها فالتثبيت يدوي والترحيل من الإعدادات بلا مفاتيح. تعليمات دائمة بأولوية قصوى، خارطة جهاز P0-P3 ولوحة جهاز وlogcat، ADB اقتران ثم اتصال تلقائي، واجهة أربع مناطق وجداول بطاقات.",
+  "sha256": "2aae0d240d273aab3017fd9c1489a5e43d204ddb81c7710a51aa6e733a901e8f",
   "certSha256": "d14edcb611f4de4ff4b2f566f008e54f61d4d63b77e3bda4775dec26580dadaf",
-  "sizeBytes": 43679673,
+  "sizeBytes": 43687865,
   "apkUrl": "",
   "apkParts": [
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.14-arm64.apk.part0",
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.14-arm64.apk.part1",
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.14-arm64.apk.part2"
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.15-arm64.apk.part0",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.15-arm64.apk.part1",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.15-arm64.apk.part2"
   ],
-  "signature": "dqLSSEnTZb+zDxPLgo+sdqiJhzKLjgjSidzax3/Rw/VHTDA4qSx88HhldSSCnNRumxyr5ev94VVH1/zUWYOLkQjPKiPC8ydarPjuc+/3gEYd1FaTnz4CHQj1yf7lNKS0/Z7wsIXJVaMhslysU1rCqe0WuZoW1nAp1/hzw5S+4nTkmxt6A0oINH9p6LM02w4W62rMGDDtSKM7kSr3FH98RW9RSbEGnpAXqf5LPzQMw3/xeZ41EdE7+mjLNKnpnG1uXWrh40HfN3Jyt3vVBXrfeLfptw9yWoYV3c4/fEvBTc9nZSLYGfj+NStwNLdgM/gkl4+xbbtItqZFj4o9pLqHfv2sDKDUXVmOAwuQ7neb7/8qNscJFQAuJvDkYdEEuFY2EYhCmvSLZtiwC65vgJ5maX19yNUj8OHFDlIzIUqhUBhhxIoERt9FZcqMnj74jSmzFJfIy5nsXl36ptFl1fy7cC0tsDBkUnex1hcIWH3jsOZQ2wfbpo+vVf8uoEbwWdW7m8eYhcaMCOMkf6jjGm0okZINZJWp5avQauxfxJhDcQtVupa3+5uvPQgVtUgUeaSHbp6EmdwQBmVd1YLStfDVyM9n85Dj2vU5ndR+8SHu1orINmQnZAVMdXmoHyg6l/rrcvcYI4epdgl0cB0OB629rj7kQHNlgETM/5E5uCn1J1o="
+  "signature": "gqVE6qclSHN5BeV520uQaNzQndzc1E5UuHNua81mFSMwV5OfuzBNu9g0Dzs9cBD6A6newBmDSPbB0zEj/GZY6zRpQAD/5240U2QN2MEdBMWHLh6xKhY7A8fS+LuFMq+FnrahR9Pk99vAMoDi5O0OvQTA+Hn/sxLcVv/J4p9nKewLFDZR/heZSDj8k02ZS/OiYIqA8XsQs/7NMV1HHOTIhuc11Ld1GjL6gSJM0hHOfNonCs/B274iAixQFx8y0P0MShqrm0t01mO//6bwfbNsmGjVpOMsrprMmbBBOk8wSGtg0W1z9Gmwp1ZPdnPBRzQ+nV7GgvpnCUzsKSW50PsTz2ZDou46C+Ji+jmjAnAG325ogdGyac0Lg4BuaBNCOCd7iMnPYkrEfwYkd0vePoAgAj5VVdNvkC4xXcU5aYf4sEINQHgwKETMHudLRM6IFYNrSztj0uMYqW+xevFuz8HjapKb7iP99saPkqvTHSnRF5G9PCd98RGOai6FVdCqsSrEtJnrQHmWnI5EyFoFY4q/bt8K4QeK/VPQXcnuIMsnHqLmZMk79q8uIy1AYhkIbByHo8CIsO/vAydeTGJ7xGzb5BPUCauxbewOIYk2PNA2AMnGI5VmH61tO1C4hmSfW8reuR5rnIJi78nIOU2+X5lJBeDgfzbU3YN72Sc/zhGVdoM="
 }
