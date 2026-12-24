@@ -1,15 +1,15 @@
 {
-  "versionCode": 207,
-  "versionName": "1.0.7",
-  "changelog": "إصلاح عيوب راوي 1.0.6: حارس دائم وبوابة توجيه موصولان فعليًا وفشل قاعدة لا يُبتلع، مؤقّت استرداد بلا حلقة سريعة وتنظيف حارس بلا إعادة ضبط، إعادة إنهاء بلا تكرار بنقطة تفتيش، تحقق مرفقات كامل بالحجم الفعلي، مزامنة توجيه حقيقية، تصريف استرداد لكل المحادثات، اختبارات مخزن SQLite حقيقي.",
-  "sha256": "67dbab13e0dc524316a6b1349805cb94e795be93c476727dfe9e2436ec6c2412",
+  "versionCode": 214,
+  "versionName": "1.0.14",
+  "changelog": "إصلاح زحمة التليفون وفقاعة الرد، حزم git وpython تتصلح وتتحقق بالإصدار، اختيار مشروع من مدير الملفات، اقتران ADB بالكود بس، تحديثات تلقائية من GitHub، حالة MCP والوكلاء المتخصصين ظاهرة.",
+  "sha256": "ff2ad3ccf60c47b5c6bc8d39da17e8d4ba94fc74a014dadc0b1415ad8717e650",
   "certSha256": "d14edcb611f4de4ff4b2f566f008e54f61d4d63b77e3bda4775dec26580dadaf",
-  "sizeBytes": 43630521,
+  "sizeBytes": 43679673,
   "apkUrl": "",
   "apkParts": [
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.7-arm64.apk.part0",
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.7-arm64.apk.part1",
-    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.7-arm64.apk.part2"
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.14-arm64.apk.part0",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.14-arm64.apk.part1",
+    "https://raw.githubusercontent.com/m08981595-max/onyx-android/main/releases/onyx-1.0.14-arm64.apk.part2"
   ],
-  "signature": "WQIZeJOfhETe8NFxMO/K0/T7WRbJsZDYCJuRIlcAS0WIstkDYj3p9M98DGoqfrFfJxdV7Le/ZFKZd2/hgrqbLYKhXg0OBWx3tHtyPjytf9hit0FgZEmymYJnhUkNwsSBO6l8By1vgdOora7BqgSoqCVq83EJ08g+myffW10+DrJcvsR23z3BXWA0BMKHDUwpKW7BZIZh/wvdGeGZOPHs4xH9u8AVRIvin1KIH6R0NGe0ft/z6zRcahecCaf/oQefdNlcJVuBEXQjO4NEg3gIy3Q6RYYALm9VwgXCbN92aVEygnw7MMcCAI+kRSchfCaM6h3rFWp6aHq4OJrRfuSVP7WzAJ1QhsPFUmqk2pZivqkzSGXy3OhbAaHuZVLFHorYJV43k47TDzmumtO6ZzIk+K5D/OqIeUWo58mg/p4zs81YXdta5iMBH15A3J3YS4msiSCZWa8xX/hBlydJO82ELv7gXWiqNjLO8S3/zH/15ezFiX3osLs0uSYv9aRMSginOBfcfHiaEFXui5hRE4hPHciywFCWpcJjbFA3qoA5yZZTXUmQIA0BwaVKQFAjJuo4VeicdbRA1oylP1PgDJU/dhPJ+QvP8CqDBSbObd5Ctk4rsHZTkkp08ycSfRKxIL6cZ9YpwyFs4D/+pWRb0WGekJAuNdMfPKrxJPnR1++l4cc="
+  "signature": "dqLSSEnTZb+zDxPLgo+sdqiJhzKLjgjSidzax3/Rw/VHTDA4qSx88HhldSSCnNRumxyr5ev94VVH1/zUWYOLkQjPKiPC8ydarPjuc+/3gEYd1FaTnz4CHQj1yf7lNKS0/Z7wsIXJVaMhslysU1rCqe0WuZoW1nAp1/hzw5S+4nTkmxt6A0oINH9p6LM02w4W62rMGDDtSKM7kSr3FH98RW9RSbEGnpAXqf5LPzQMw3/xeZ41EdE7+mjLNKnpnG1uXWrh40HfN3Jyt3vVBXrfeLfptw9yWoYV3c4/fEvBTc9nZSLYGfj+NStwNLdgM/gkl4+xbbtItqZFj4o9pLqHfv2sDKDUXVmOAwuQ7neb7/8qNscJFQAuJvDkYdEEuFY2EYhCmvSLZtiwC65vgJ5maX19yNUj8OHFDlIzIUqhUBhhxIoERt9FZcqMnj74jSmzFJfIy5nsXl36ptFl1fy7cC0tsDBkUnex1hcIWH3jsOZQ2wfbpo+vVf8uoEbwWdW7m8eYhcaMCOMkf6jjGm0okZINZJWp5avQauxfxJhDcQtVupa3+5uvPQgVtUgUeaSHbp6EmdwQBmVd1YLStfDVyM9n85Dj2vU5ndR+8SHu1orINmQnZAVMdXmoHyg6l/rrcvcYI4epdgl0cB0OB629rj7kQHNlgETM/5E5uCn1J1o="
 }
